@@ -1,0 +1,6 @@
+{
+  "name": "Saffron & Crumb",
+  "description": "Artisanal small-batch sweets, patisserie confections, and custom celebration order bookings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
